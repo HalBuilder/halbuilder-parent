@@ -26,10 +26,10 @@
   </developers>
 
   <scm>
-    <connection>scm:git:git@github.com:HalBuilder/${project.artifactId}.git</connection>
-    <developerConnection>scm:git:git@github.com:HalBuilder/${project.artifactId}.git</developerConnection>
-    <tag>HEAD</tag>
+    <connection>scm:git:git@github.com:HalBuilder/halbuilder-parent.git</connection>
+    <developerConnection>scm:git:git@github.com:HalBuilder/halbuilder-parent.git</developerConnection>
     <url>http://www.gotohal.net</url>
+    <tag>HEAD</tag>
   </scm>
   <distributionManagement>
     <repository>
